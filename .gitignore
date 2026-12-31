@@ -1,0 +1,15 @@
+
+# Python virtual environment
+.venv/
+venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Audit logs
+audit_logs/
+
+# Temporary files
+*.tmp
+.DS_Store
